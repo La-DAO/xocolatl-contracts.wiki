@@ -3,15 +3,11 @@
 * Glossary
 * Smart Contract Architecture
 
-***
-
 # Core Concepts
 * [Stablecoins](https://github.com/PipilaDAO/xocolatl-contracts/wiki/stablecoins)
 * [Collateralized Debt Position (CDP)](https://github.com/PipilaDAO/xocolatl-contracts/wiki/_Sidebar/cdp)
 * [Oracles](https://github.com/PipilaDAO/xocolatl-contracts/wiki/oracles)
 * [Upgradeability](https://github.com/PipilaDAO/xocolatl-contracts/wiki/upgradeability)
-
-***
 
 # Smart Contracts
 * Xocolatl Contract
