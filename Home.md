@@ -9,7 +9,7 @@
 * Stablecoins
 * Collateralized Debt Position (CDP)
 * Oracles
-* Upgradeability
+* [Upgradeability](https://github.com/PipilaDAO/xocolatl-contracts/wiki/upgradeability)
 
 ***
 
