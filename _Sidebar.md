@@ -6,7 +6,7 @@
 
 ### Core Concepts
 * Stablecoins
-* CDP
+* Collateralized Debt Position
 * Oracles
 * Upgradeability
 
