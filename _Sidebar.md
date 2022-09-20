@@ -6,10 +6,10 @@
 ***
 
 ### Core Concepts
-* Stablecoins
-* Collateralized Debt Position
-* Oracles
-* Upgradeability
+* [Stablecoins](https://github.com/PipilaDAO/xocolatl-contracts/wiki/stablecoins)
+* [Collateralized Debt Position](https://github.com/PipilaDAO/xocolatl-contracts/wiki/cdp)
+* [Oracles](https://github.com/PipilaDAO/xocolatl-contracts/wiki/oracles)
+* [Upgradeability](https://github.com/PipilaDAO/xocolatl-contracts/wiki/upgradeability)
 
 ***
 
