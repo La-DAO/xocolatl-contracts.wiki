@@ -4,7 +4,7 @@ Los oráculos proporcionan un puente entre el mundo real y los contratos intelig
 
 Los oráculos desempeñan un papel fundamental a la hora de facilitar todo el potencial de utilidad de los contratos inteligentes. Sin una conexión fiable con las condiciones del mundo real, los contratos inteligentes no pueden servir eficazmente al mundo real.
 
-
+En el contexto de la fijación de precios, un oráculo es una API en el blockchain para obtener precios. **En pocas palabras, te dice cuál es el precio de un activo en un momento dado.**
 
 
 ## ¿Cómo utilizan los contratos inteligentes los oráculos?
