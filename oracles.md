@@ -16,5 +16,5 @@ Los contratos inteligentes también utilizan oráculos para obtener otras capaci
 * Llamar a APIs externas
 * Automatizar las funciones de los contratos inteligentes como Keepers
 
-![image](https://user-images.githubusercontent.com/65864145/191470649-0ffa0e11-04f0-46f1-9ffc-6aafb25346df.png)
+![image](https://user-images.githubusercontent.com/65864145/191470850-d942797b-590c-48a5-91e5-8ff845f6bc0b.png)
 
