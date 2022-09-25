@@ -1,4 +1,4 @@
-## Actualizable
+## Que es un contrato actualizable? Xoc es actualizable?
 
 Como se describe en la documentación de OpenZeppelin, "Los contratos inteligentes en Ethereum son inmutables de forma predeterminada. Una vez que los creas, no hay forma de alterarlos, actuando efectivamente como un contrato inquebrantable entre los participantes". Sin embargo, la capacidad de actualización se puede lograr haciendo que los sistemas de contrato sean modulares con la memoria cuidadosamente planificado. Otra forma, más comúnmente utilizada es el patrón proxy.
 
@@ -19,7 +19,7 @@ El contrato ERC20 de Xocolatl no debe limitarse en este momento a las funciones 
 
 
 ***
-## Upgradeability
+## What is upgradeability in smart contracts? Is XOC upgradeable?
 
 As described in OpenZeppelin documentation, "Smart contracts in Ethereum are immutable by default. Once you create them there is no way to alter them, effectively acting as an unbreakable contract among participants." However, upgradability can be achieved by circumventing this and making contract systems modular with state carefully planned. Another way, more commonly used is the Proxy-pattern.  
 
