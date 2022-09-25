@@ -1,7 +1,7 @@
 As described in OpenZeppelin documentation, "Smart contracts in Ethereum are immutable by default. Once you create them there is no way to alter them, effectively acting as an unbreakable contract among participants." However, upgradability can be achieved by circumventing this and making contract systems modular with state carefully planned. Another way, more commonly used is the Proxy-pattern.  
 
 The proxy-pattern leverages on the following:
-* Use of the `delegate call` opcode. This means that a contract can call a function logic in another contract while maintaining its context (or in other words use its own state variables) when executing the function.
+* Use of the `delegate call` opcode. This means that a contract can call a function logic in another contract while maintaining its context. In other words, the contract uses its own state variables, but uses logic from a separate contract.
 * Use of an implementation contract with the desired functionality.
 * Maintaining state variable order during updates.  
 
