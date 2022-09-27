@@ -1,1 +1,6 @@
-Here goes stablecoins
+The name already reveals a lot. A stablecoin refers to a token or cryptocurrency that tries to maintain a stable price. We must understand that the value of anything is relative measure to the price of another thing.
+
+So, a stablecoin is a cryptocurrency that mantains its value against other coin. The value of a stablecoin is pegged to an existing asset, most often the US Dollar, but there are others tied to euro and gold too. Before we explain why a stablecoin with an equal parity to the Mexican peso, we will explain why stablecoins exist in the first thing.
+
+Bitcoin, ether and other cryptocurrencies, experience high volatility. This is normal since these assets are in a process of monetization and still trying to get acceptance and grow the market cap. Once this is achieved, this type of cryptocurrencies will trend to become stable. Market cap refers to the total value of all the available assets. While this market cap is smaller, volatility will trend to be higher. Stablecoins wants to feature the best of both worlds, the parity to something we know, and we are used to as a value concept, but have the uses of a cryptocurrency.
+Xocolatl is intended to be pegged to the Mexican Peso. Mexico as the 15th economy in the world, and a leading country in Latin America, has a great potential to develop a lots of applications on the crypto world, DeFi, suscriptions, and even taxes may be develop in the chain, but for everyone to understand, a stablecoin that refers to something we all know, is needed, and here is where Xocolatl is born.
