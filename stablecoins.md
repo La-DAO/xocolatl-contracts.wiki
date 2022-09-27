@@ -1,12 +1,13 @@
-# ¿Qué son las monedas estables?
+## ¿Qué son las monedas estables?
 EL nombre ya revela bastante, un token o cryptomoneda estable, es aquella que trata de mantener su valor estable. Es importante que entendamos que el valor de cualquier cosa tiene como referencia siempre el valor de otra cosa.
 
 Entonces, una moneda estable, es ese crypto activo que mantiene un valor estable comparado a otra moneda. La mayoría de las monedas estables tienen su valor referenciado al Dólar Estadounidense, aun así existen monedas estables cuyo valor de referencia es el euro o el oro. Antes de explicar, porque la existencia de una moneda estable en referencia al peso mexicano, explicaremos porque existen del todo las monedas estables.  
 Bitcoin, ether y otras monedas experimentan alta volatilidad. Esto es normal ya que estos activos esta en proceso de monetización, y aun intentan ser reconocidas, aceptadas y crecer su capacidad de mercado. Una vez que se cumpla este objetivo, la tendencia es que el valor de estas monedas se estabilice.  La capacidad del mercado o market cap, en inglés, se refiere al valor total de los activos disponibles en el mercado. Mientras este market cap sea pequeño, la volatilidad será alta. Las monedas estables, tratan de ofrecer lo mejor de los dos mundos, darle valor a algo que ya conocemos, con la capacidad y ventajas que ofrecen las cryptomonedas. 
 
 Xocolatl, es la moneda estable, dentro del mundo crypto, para tener paridad con el peso mexicano. Mexico como la 15va economía del mundo,  y líder en Latinoamérica tiene gran potencial de desarrollar una gran variedad de aplicaciones en las redes crypto. Aplicaciones financieras descentralizadas, suscripciones, e incluso el pago de impuestos, pudiera desarrollarse. Pero para que todos lo entendamos, era importante que existiera una moneda en la cual todos entendamos el valor, y por eso nace $XOC.
+***
 
-# ¿what are stablecoins?
+## ¿what are stablecoins?
 The name already reveals a lot. A stablecoin refers to a token or cryptocurrency that tries to maintain a stable price. We must understand that the value of anything is relative measure to the price of another thing.
 
 So, a stablecoin is a cryptocurrency that mantains its value against other coin. The value of a stablecoin is pegged to an existing asset, most often the US Dollar, but there are others tied to euro and gold too. Before we explain why a stablecoin with an equal parity to the Mexican peso, we will explain why stablecoins exist in the first thing.
