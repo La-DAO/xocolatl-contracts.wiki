@@ -7,7 +7,7 @@ Bitcoin, ether y otras monedas experimentan alta volatilidad. Esto es normal ya 
 Xocolatl, es la moneda estable, dentro del mundo crypto, para tener paridad con el peso mexicano. Mexico como la 15va economía del mundo,  y líder en Latinoamérica tiene gran potencial de desarrollar una gran variedad de aplicaciones en las redes crypto. Aplicaciones financieras descentralizadas, suscripciones, e incluso el pago de impuestos, pudiera desarrollarse. Pero para que todos lo entendamos, era importante que existiera una moneda en la cual todos entendamos el valor, y por eso nace $XOC.
 ***
 
-## ¿what are stablecoins?
+## ¿What are stablecoins?
 The name already reveals a lot. A stablecoin refers to a token or cryptocurrency that tries to maintain a stable price. We must understand that the value of anything is relative measure to the price of another thing.
 
 So, a stablecoin is a cryptocurrency that mantains its value against other coin. The value of a stablecoin is pegged to an existing asset, most often the US Dollar, but there are others tied to euro and gold too. Before we explain why a stablecoin with an equal parity to the Mexican peso, we will explain why stablecoins exist in the first thing.
