@@ -7,4 +7,6 @@ Sin embargo, se ha decido añadir la siguiente funcionalidad disponible por medi
 * `Flashmint`: se refiere a la capacidad de obtener un prestamo tipo 'flashloan'. Estos sirven para temas de arbitraje de precio y oportunidades de liquidacion cuando los precios del colateral caen y los usuarios "respaldando" el valor de XOC olvidan disminuir su cantidad circulante de XOC.  
   
 * `Actualizable`: debido a que no se sabe con certeza que funciones puedan existir en el futuro, el contrato se desplego con capacidad actualizable, que solo usuarios con el rol adecuado pueden iniciar el proceso de actualizar el contrato.  
+
+* `Pausable`: en caso de algun hack o emergencia, el contrato tiene la posiblidad de congelar momentariamente las transferencias de token.
   
