@@ -8,7 +8,7 @@
 
 ### Core Concepts
 * [Stablecoins](https://github.com/PipilaDAO/xocolatl-contracts/wiki/stablecoins)
-* [Collateralized Debt Position](https://github.com/PipilaDAO/xocolatl-contracts/wiki/cdp)
+* [Collateralized Debt Position](https://github.com/La-DAO/xocolatl-contracts/wiki/Collateralized-Debt-Position)
 * [Oracles](https://github.com/PipilaDAO/xocolatl-contracts/wiki/oracles)
 * [Upgradeability](https://github.com/PipilaDAO/xocolatl-contracts/wiki/upgradeability)
 
