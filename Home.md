@@ -1,7 +1,7 @@
 # Protocol
 * [Background](https://github.com/PipilaDAO/xocolatl-contracts/wiki/background)
 * Glossary
-* Smart Contract Architecture
+* [Smart Contract Architecture](https://github.com/La-DAO/xocolatl-contracts/wiki/smart-contract-architecture)
 
 # Core Concepts
 * [Stablecoins](https://github.com/PipilaDAO/xocolatl-contracts/wiki/stablecoins)
