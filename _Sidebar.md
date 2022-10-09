@@ -1,6 +1,6 @@
 ## [Home](https://github.com/PipilaDAO/xocolatl-contracts/wiki)
 ### Protocol
-* [Background]((https://github.com/PipilaDAO/xocolatl-contracts/wiki/background)
+* [Background](https://github.com/PipilaDAO/xocolatl-contracts/wiki/background)
 * Glossary
 * Smart Contract Architecture
 
