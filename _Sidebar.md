@@ -15,7 +15,7 @@
 ***
 
 ### Smart Contracts
-* Xocolatl Contract
+* [Xocolatl Contract](https://github.com/La-DAO/xocolatl-contracts/wiki/xocolatl-contract)
 * House of Coin
 * House of Reserve
 * Assets Accountant
