@@ -1,7 +1,7 @@
 ## Descripcion
 El contrato "Xocolatl" es una extension de la implementation ERC20 desarrollada por OpenZeppelin. Este contrato permite la funcionalidad basica de cualquier token ERC20 (transferir, aprobar y conservar en wallet el token). 
 
-Sin embargo, se ha decido añadir la siguiente funcionalidad disponible por medio de las librerias de OpenZeppelin:
+Sin embargo, se ha decidido añadir la siguiente funcionalidad disponible por medio de las librerias de OpenZeppelin:
 * `Autorizaciones`: el contrato permite tener un sistema de roles o autorizaciones para las funciones que acuñan y queman la cantidad circulante de token, igual para actualizar el mismo contrato (mas detalles adelante).  
   
 * `Flashmint`: se refiere a la capacidad de obtener un prestamo tipo 'flashloan'. Estos sirven para temas de arbitraje de precio y oportunidades de liquidacion cuando los precios del colateral caen y los usuarios "respaldando" el valor de XOC olvidan disminuir su cantidad circulante de XOC.  
