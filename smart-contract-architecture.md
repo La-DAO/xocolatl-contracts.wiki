@@ -15,3 +15,6 @@ contracts/
         ├── UMAOracleHelper.sol  
         └── UMAOracleInterfaces.sol  
 
+## Diagrama
+![Xocolatl_system_diagram](https://user-images.githubusercontent.com/32775237/195336191-ff4758cd-be67-4221-a156-64d7c6eee2d0.png)
+
