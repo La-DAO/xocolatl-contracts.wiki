@@ -1,5 +1,5 @@
 # Introduction
-México no tiene una moneda estable ERC20 que represente al peso (MXN) en DeFi -- Finanzas Descentralizadas. La misión de La DAO es formar parte del ecosistema aportando con $XOC como un bien común en donde cualquier persona puede usarla para cualquier fin.
+Xocolatl, es la moneda estable decentralizada, dentro del mundo crypto, para tener paridad con el peso mexicano. México como la 15va economía del mundo, y líder en Latinoamérica tiene gran potencial de desarrollar una gran variedad de aplicaciones en las redes crypto. Aplicaciones financieras descentralizadas, suscripciones, e incluso el pago de impuestos, pudiera desarrollarse. Pero para que todos lo entendamos, era importante que existiera una moneda en la cual todos entendamos el valor, y por eso nace $XOC.
 
 # Protocol
 * [Background](https://github.com/PipilaDAO/xocolatl-contracts/wiki/background)
