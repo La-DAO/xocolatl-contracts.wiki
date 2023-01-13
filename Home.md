@@ -14,7 +14,7 @@ México no tiene una moneda estable ERC20 que represente al peso (MXN) en DeFi -
 
 # Smart Contracts
 * [Xocolatl Contract](https://github.com/La-DAO/xocolatl-contracts/wiki/xocolatl-contract)
-* House of Coin
+* [House of Coin](https://github.com/La-DAO/xocolatl-contracts/wiki/house-of-coin)
 * House of Reserve
 * Assets Accountant
 * House of Oracle
