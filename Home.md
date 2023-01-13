@@ -1,3 +1,6 @@
+# Introduction
+México no tiene una moneda estable ERC20 que represente al peso (MXN) en DeFi -- Finanzas Descentralizadas. La misión de La DAO es formar parte del ecosistema aportando con $XOC como un bien común en donde cualquier persona puede usarla para cualquier fin.
+
 # Protocol
 * [Background](https://github.com/PipilaDAO/xocolatl-contracts/wiki/background)
 * Glossary
