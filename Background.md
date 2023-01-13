@@ -1,5 +1,3 @@
-Xocolatl, es la moneda estable decentralizada, dentro del mundo crypto, para tener paridad con el peso mexicano. México como la 15va economía del mundo, y líder en Latinoamérica tiene gran potencial de desarrollar una gran variedad de aplicaciones en las redes crypto. Aplicaciones financieras descentralizadas, suscripciones, e incluso el pago de impuestos, pudiera desarrollarse. Pero para que todos lo entendamos, era importante que existiera una moneda en la cual todos entendamos el valor, y por eso nace $XOC.
-
 ## Problemas que resuelve $XOC
 ### Desbancarización
 El accesso a un banco en México es uno de los puntos fallídos del sistema financiero actual. Mucha gente no usa el banco por diferentes razones, entre ellas:
