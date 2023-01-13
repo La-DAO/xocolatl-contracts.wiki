@@ -1,5 +1,5 @@
 ## Descripcion
-El contrato "HouseOfCoin", o casa de moneda, es donde se realizan las operaciones para acuñar y quemar XOC.
+El contrato "HouseOfCoin", o casa de moneda, es donde se realizan las operaciones para acuñar y amortizar(quemar) XOC.
 
 Este contrato tiene dos funciones basicas. 
   
