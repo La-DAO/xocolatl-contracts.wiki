@@ -1,4 +1,4 @@
-## History
+# History
 
 Durante varios encuentros de miembros de **La DAO** en conferencias del ecosistema de Ethereum, se discutió motivos por el cual México no tiene una moneda estable ERC20 que represente al peso (MXN) en DeFi -- Finanzas Descentralizadas. Entre las conclusiones, se discutió que no había un grupo de gente con la motivación y la determinación de crear esa moneda. Con ese espíritu en mente a finales de 2021 nace La DAO. La misión de La DAO es formar parte del ecosistema web3 aportando con nuestro primer proyecto: Xocolatl. Xocolatl o simplemente $XOC es la primera moneda estable digital respaldada en valor crypto y descentralizada que es un bien común. Cualquier persona puede usar $XOC con cualquier  fin y utilizarla libremente para hacer transferencias en denominación en pesos en la blockchain.
    
@@ -9,7 +9,7 @@ During various encounters of La DAO members at conferences of the Ethereum ecosy
 
    
 
-## Problems that $XOC resolves
+# Problems that $XOC resolves
 
 ### Desbancarización
 El accesso a un banco en México es uno de los puntos fallídos del sistema financiero actual. Mucha gente no usa el banco por diferentes razones, entre ellas:
