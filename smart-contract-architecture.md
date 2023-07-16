@@ -1,6 +1,11 @@
-## Sistema
-Se refiere como sistema XOC, al colectivo de contratos que permiten la funcionalidad de $XOC como moneda token ERC20 respaldada por colateral. El sistema consiste de los siguientes contratos:
+## Xocolatl System
 
+El "sistema Xocolatl" se refiere al colectivo de contratos inteligentes que permiten la funcionalidad de $XOC como stablecoin. Éstos incluyen el token ERC20, las casas de reserva donde se resguarda el colateral que respalda el $XOC en circulación. El contrato "contador" donde se mantiene registro de todos los balances de los usuarios, y la casa de la moneda donde se permite la acción de acuñado de $XOC. Dicho sistema consiste de los siguientes contratos:
+
+--------------------------
+
+The "Xocolatl system" refers to the collective of smart contracts that enable the functionality of $XOC as a stablecoin. These include the ERC20 token, the reserve houses where the collateral that backs circulating $XOC is kept. The accountant contract where a record of all user balances is kept, and the mint house where the minting of $XOC is allowed. This system consists of the following contracts:
+   
 contracts/  
 ├── AssetsAccountant.sol  
 ├── HouseOfCoin.sol  
