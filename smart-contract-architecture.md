@@ -38,6 +38,7 @@ contracts/
         └── UMAOracleInterfaces.sol   
 
 ## Diagram
-![Xocolatl_system_architecture](https://github.com/La-DAO/xocolatl-contracts/assets/32775237/b59a4d0f-b8cb-4989-97e7-c1278c2b6ca8)
+   
+![Xocolatl_system_architecture_](https://github.com/La-DAO/xocolatl-contracts/assets/32775237/d19adce0-fa67-4b87-985d-0bb84bc7c4a7)
 
 
