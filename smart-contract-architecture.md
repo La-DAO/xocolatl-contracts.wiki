@@ -6,19 +6,36 @@ El "sistema Xocolatl" se refiere al colectivo de contratos inteligentes que perm
 
 The "Xocolatl system" refers to the collective of smart contracts that enable the functionality of $XOC as a stablecoin. These include the ERC20 token, the reserve houses where the collateral that backs circulating $XOC is kept. The accountant contract where a record of all user balances is kept, and the mint house where the minting of $XOC is allowed. This system consists of the following contracts:
    
-contracts/  
-├── AssetsAccountant.sol  
-├── HouseOfCoin.sol  
-├── HouseOfReserve.sol  
-├── Xocolatl.sol  
-├── abstract  
-│   └── OracleHouse.sol  
-└── utils  
-    ├── redstone  
-    │   └── PriceAware.sol  
-    └── uma  
-        ├── UMAOracleHelper.sol  
-        └── UMAOracleInterfaces.sol  
+contracts/
+├── AccountLiquidator.sol
+├── AssetsAccountant.sol
+├── HouseOfCoin.sol
+├── HouseOfReserve.sol
+├── Xocolatl.sol
+├── abstract
+│   └── OracleHouse.sol
+├── interfaces
+│   ├── IAssetsAccountant.sol
+│   ├── IERC20Extension.sol
+│   ├── IHouseOfCoin.sol
+│   ├── IHouseOfReserve.sol
+│   ├── IOracle.sol
+│   ├── IWETH.sol
+│   ├── chainlink
+│   │   └── IAggregatorV3.sol
+│   └── uma
+│       ├── IAddressWhitelist.sol
+│       ├── IOptimisticOracleV2.sol
+│       ├── IUMAFinder.sol
+│       └── IdentifierWhitelistInterface.sol
+└── utils
+    ├── chainlink
+    │   └── ChainlinkComputedOracle.sol
+    ├── redstone
+    │   └── PriceAware.sol
+    └── uma
+        ├── UMAOracleHelper.sol
+        └── UMAOracleInterfaces.sol
 
 ## Diagram
 ![Xocolatl_system_diagram](https://user-images.githubusercontent.com/32775237/195336191-ff4758cd-be67-4221-a156-64d7c6eee2d0.png)
