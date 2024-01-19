@@ -15,6 +15,20 @@ Durante varios encuentros de miembros de **La DAO** en conferencias del ecosiste
 
 # Problems that $XOC resolves
 
+### The Unbanked
+Access to a bank in Mexico is one of the failing points of the current financial system. Many people don't use the bank for a variety of reasons, including:
+1. Have a bad credit and are avoiding being deprived of their remaining income by seizing from the banks.
+2. Fear of robbery due to the history of failed banks in Mexico (eg El Arbolito).
+3. General lack of education and physical access to a banking location.
+4. Abuses in interest rates and fees by many of the Mexican financial service providers.
+   
+These conditions create a large number of people who do not have access to financial opportunities to grow, and thus, it accentuates the socioeconomic differences of Mexicans. $XOC is an ERC20 token in EVM (Ethereum virtual machine) ecosystems. This means that anyone can get it and immediately have access to the emerging financial system in DeFi.
+
+### Burocratic banking system
+Not only is $XOC compatible with any DeFi protocol but it can also be used without requiring permission or waiting for any counterpart bank to transfer and confirm the transfer. With $XOC you can complete transfers in a matter of seconds (depending on the blockchain or L2), without the need for expensive banking infrastructure.
+
+----------------
+     
 ### Desbancarización
 El accesso a un banco en México es uno de los puntos fallídos del sistema financiero actual. Mucha gente no usa el banco por diferentes razones, entre ellas:
 1.  Tiene mal crédito, y evita ser deprivado de sus ingresos restantes.
@@ -27,19 +41,4 @@ Estas condiciones, crean un gran número de gente que no tiene acceso a oportuni
 ### Burocracia del sistema bancario
 
 No solo $XOC es compatible con cualquier protocolo DeFi pero también puede usarse sin requerir permiso o esperar que algún banco contraparte transfiera y confirme la transferencia. Con $XOC se puede finalizar transferencias en cuestión de segundos (dependiendo de la blockchain o L2), sin la necesidad de la costosa infraestructura bancaria.
-    
-     
-----------------
-     
 
-### The Unbanked
-Access to a bank in Mexico is one of the failing points of the current financial system. Many people don't use the bank for a variety of reasons, including:
-1. Have a bad credit and are avoiding being deprived of their remaining income by seizing from the banks.
-2. Fear of robbery due to the history of failed banks in Mexico (eg El Arbolito).
-3. General lack of education and physical access to a banking location.
-4. Abuses in interest rates and fees by many of the Mexican financial service providers.
-   
-These conditions create a large number of people who do not have access to financial opportunities to grow, and thus, it accentuates the socioeconomic differences of Mexicans. $XOC is an ERC20 token in EVM (Ethereum virtual machine) ecosystems. This means that anyone can get it and immediately have access to the emerging financial system in DeFi.
-
-### Burocratic banking system
-Not only is $XOC compatible with any DeFi protocol but it can also be used without requiring permission or waiting for any counterpart bank to transfer and confirm the transfer. With $XOC you can complete transfers in a matter of seconds (depending on the blockchain or L2), without the need for expensive banking infrastructure.
